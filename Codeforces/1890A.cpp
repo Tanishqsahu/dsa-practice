@@ -19,25 +19,26 @@ void solve(){
     if(mp.size() == 1){
         cout << "YES\n";
     }
-    elseif(mp.size()==2) {
+    else if(mp.size()==2) {
         auto it = mp.begin();
         int a = it->second;
         it++;
         int b = it->second;
 
-        if(abs(a - b) == 1){
+        if(abs(a - b) <= 1){
             cout << "YES\n";
         }
         else{
             cout << "NO\n";
         }
+    }
 
     else {
         cout << "NO\n";
     }
 
-    }
 }
+
 
 
 int main() {
